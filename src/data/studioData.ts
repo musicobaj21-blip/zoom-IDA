@@ -1,0 +1,202 @@
+import { ChatMessage, HudPreset, StudentParticipant } from '../types/studio';
+
+export const STUDIO_ASSETS = {
+  hostCamSimulated: '/src/assets/images/studio_host_cam_1796690608422.jpg',
+  dawSessionDemo: '/src/assets/images/daw_session_screen_1796690611395.jpg',
+  photoStudioDemo: '/src/assets/images/photo_studio_demo_1796690610884.jpg',
+  idaLogoUrl: 'https://registroacademico.idachile.cl/images/ida-orange.png',
+} as const;
+
+export const COURSE_META = {
+  courseName: 'Diplomado en Producción Musical & Mezcla — Clase 08',
+  shortCourse: 'Producción Musical & Mezcla · C08',
+  teacherName: 'Prof. Francisco Rumie',
+  teacherRole: 'Docente Titular · Ingeniería en Sonido',
+  roomCode: 'IDA-SALA-04 · Cabina Estéreo',
+  schedule: 'Lunes 19:00 – 21:30 CLT',
+  nchCode: 'NCh 2728',
+  sgaBookCode: 'LIB-2026-PMM-008',
+  bunnyFolder: '/diplomados/produccion-musical-2026/clase-08',
+  initialRecordingSeconds: 42 * 60 + 18, // 00:42:18
+} as const;
+
+export const HUD_PRESETS: Record<'music' | 'photo' | 'mix', HudPreset> = {
+  music: {
+    id: 'music',
+    label: 'Música / Armonía',
+    items: [
+      { label: 'Tonalidad', value: 'Dm7 → G7 → Cmaj7' },
+      { label: 'Tempo', value: '112 BPM' },
+      { label: 'Modo', value: 'Escala Dórica' },
+    ],
+  },
+  photo: {
+    id: 'photo',
+    label: 'Foto / Video',
+    items: [
+      { label: 'Iluminación', value: 'Luz Clave 45°' },
+      { label: 'Exposición', value: 'f/2.8 · 1/125s · ISO 400' },
+      { label: 'Balance', value: '5600K · RAW 14-bit' },
+    ],
+  },
+  mix: {
+    id: 'mix',
+    label: 'Mezcla / DAW',
+    items: [
+      { label: 'Bus Comp', value: 'Ratio 4:1 · Attack 10ms' },
+      { label: 'Loudness', value: '-14.0 LUFS Integrado' },
+      { label: 'Muestreo', value: '48 kHz / 24-bit Estéreo' },
+    ],
+  },
+};
+
+export const INITIAL_STUDENTS: StudentParticipant[] = [
+  {
+    id: 'stu-1',
+    name: 'Camila Valenzuela',
+    initials: 'CV',
+    rut: '19.482.310-4',
+    specialty: 'Producción & Teclados',
+    entryTime: '18:59:12',
+    permanencePct: 100,
+    status: 'presente',
+    isMuted: true,
+    handRaised: true,
+    audioLevel: 0.04,
+    hasStereoInterface: true,
+    instrumentTag: 'Nord Stage 4 · Estéreo',
+  },
+  {
+    id: 'stu-2',
+    name: 'Matías Echeverría',
+    initials: 'ME',
+    rut: '20.115.894-K',
+    specialty: 'Guitarra Eléctrica',
+    entryTime: '19:00:08',
+    permanencePct: 100,
+    status: 'presente',
+    isMuted: false,
+    handRaised: false,
+    audioLevel: 0.42,
+    hasStereoInterface: true,
+    instrumentTag: 'Focusrite 2i2 · Guitarra',
+  },
+  {
+    id: 'stu-3',
+    name: 'Sofía Riquelme',
+    initials: 'SR',
+    rut: '18.904.621-2',
+    specialty: 'Canto Popular & Voz',
+    entryTime: '19:01:24',
+    permanencePct: 98,
+    status: 'presente',
+    isMuted: true,
+    handRaised: false,
+    audioLevel: 0.02,
+    hasStereoInterface: true,
+    instrumentTag: 'Shure SM7B · Voz',
+  },
+  {
+    id: 'stu-4',
+    name: 'Benjamín Araya',
+    initials: 'BA',
+    rut: '21.334.019-7',
+    specialty: 'Mezcla en Pro Tools',
+    entryTime: '19:00:41',
+    permanencePct: 99,
+    status: 'presente',
+    isMuted: true,
+    handRaised: false,
+    audioLevel: 0.05,
+    hasStereoInterface: true,
+    instrumentTag: 'Loopback DAW Estéreo',
+  },
+  {
+    id: 'stu-5',
+    name: 'Valentina Bustos',
+    initials: 'VB',
+    rut: '19.772.450-1',
+    specialty: 'Piano & Composición',
+    entryTime: '19:04:15',
+    permanencePct: 93,
+    status: 'atraso',
+    isMuted: true,
+    handRaised: true,
+    audioLevel: 0.03,
+    hasStereoInterface: true,
+    instrumentTag: 'Yamaha CP88 · Estéreo',
+  },
+  {
+    id: 'stu-6',
+    name: 'Tomás Fuentes',
+    initials: 'TF',
+    rut: '20.648.903-8',
+    specialty: 'Bajo Eléctrico & Synth',
+    entryTime: '19:00:19',
+    permanencePct: 100,
+    status: 'presente',
+    isMuted: true,
+    handRaised: false,
+    audioLevel: 0.04,
+    hasStereoInterface: false,
+    instrumentTag: 'Universal Audio Volt',
+  },
+];
+
+export const INITIAL_MESSAGES: ChatMessage[] = [
+  {
+    id: 'msg-1',
+    senderName: 'Prof. Francisco Rumie',
+    senderRole: 'host',
+    timestamp: '19:05',
+    text: 'Bienvenidos a la Clase 08. Recuerden conectar sus audífonos para escuchar el paneo estéreo real en 256 kbps sin compresión.',
+  },
+  {
+    id: 'msg-2',
+    senderName: 'Prof. Francisco Rumie',
+    senderRole: 'host',
+    timestamp: '19:14',
+    text: 'Les comparto la plantilla oficial de sesión y la guía armónica de hoy para trabajar el compresor de bus sobre la progresión Dm7 → G7 → Cmaj7.',
+    pinned: true,
+    material: {
+      fileName: 'Template_Mezcla_ProTools_Clase08.ptx',
+      fileType: 'preset',
+      sizeLabel: '4.2 MB · Pro Tools / Ableton',
+      description: 'Plantilla con envíos paralelos, bus de batería y cadena vocal',
+    },
+  },
+  {
+    id: 'msg-3',
+    senderName: 'Camila Valenzuela',
+    senderRole: 'student',
+    timestamp: '19:21',
+    text: 'Profe, el estéreo se escucha increíble acá con los DT 770. Cuando pueda, ¿me da escenario estéreo para probar el voicing de Dm9 en el Nord?',
+  },
+  {
+    id: 'msg-4',
+    senderName: 'Prof. Francisco Rumie',
+    senderRole: 'host',
+    timestamp: '19:28',
+    text: 'Aquí van también los stems de batería y bajo en 48 kHz más la pauta en PDF para la práctica evaluada.',
+    pinned: true,
+    material: {
+      fileName: 'Stems_Ritmo_112BPM_48kHz_Stereo.wav',
+      fileType: 'wav',
+      sizeLabel: '38.6 MB · WAV 24-bit',
+      description: 'Pistas multipista sin compresión para ejercicio de mezcla',
+    },
+  },
+  {
+    id: 'msg-5',
+    senderName: 'Matías Echeverría',
+    senderRole: 'student',
+    timestamp: '19:36',
+    text: 'Descargado. Ya tengo lista la guitarra limpia por la Focusrite para pasar por el bus de reverb.',
+  },
+];
+
+export const VIRTUAL_CH2_DEVICES = [
+  { deviceId: 'virtual-loopback-daw', label: 'Loopback Estéreo DAW (Ableton / Pro Tools)' },
+  { deviceId: 'virtual-scarlett-2i2', label: 'Focusrite Scarlett 2i2 USB (Línea 1-2 Estéreo)' },
+  { deviceId: 'virtual-ua-apollo', label: 'Universal Audio Apollo Twin (Virtual 1-2)' },
+];

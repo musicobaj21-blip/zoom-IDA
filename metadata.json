@@ -1,0 +1,6 @@
+{
+  "name": "IDA Live Studio — Aula Virtual de Artes & Música",
+  "description": "Plataforma de aula virtual de audio estéreo de alta fidelidad (WebRTC/WebAudio) diseñada para el Instituto de las Artes de Chile.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

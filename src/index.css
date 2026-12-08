@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root,
+[data-institute="ida"] {
+  --brand-primary: #f97316;
+  --brand-hover: #ea580c;
+  --brand-soft: #fdba74;
+  --brand-tint: rgba(249, 115, 22, 0.12);
+  --brand-tint-strong: rgba(249, 115, 22, 0.22);
+  --brand-border: rgba(249, 115, 22, 0.35);
+  --brand-avatar-bg: #fff7ed;
+  --brand-avatar-fg: #ea580c;
+  --brand-gradient-from: #fb923c;
+  --brand-gradient-to: #ea580c;
+}
+
+[data-institute="inc"] {
+  --brand-primary: #4f46e5;
+  --brand-hover: #4338ca;
+  --brand-soft: #a5b4fc;
+  --brand-tint: rgba(79, 70, 229, 0.14);
+  --brand-tint-strong: rgba(79, 70, 229, 0.24);
+  --brand-border: rgba(79, 70, 229, 0.38);
+  --brand-avatar-bg: #eef2ff;
+  --brand-avatar-fg: #4338ca;
+  --brand-gradient-from: #6366f1;
+  --brand-gradient-to: #4338ca;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #0b0c0e;
+  color: #f4f4f5;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom precision dark studio scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111215;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Studio precision fader styling */
+input[type="range"].studio-fader {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].studio-fader::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: #27272a;
+}
+
+input[type="range"].studio-fader::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 22px;
+  border-radius: 4px;
+  background: #f4f4f5;
+  border: 2px solid var(--brand-primary);
+  margin-top: -8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+input[type="range"].studio-fader::-webkit-slider-thumb:hover {
+  transform: scale(1.06);
+  background: #ffffff;
+}
+
+input[type="range"].studio-fader:focus-visible {
+  outline: none;
+}
+
+input[type="range"].studio-fader::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: #27272a;
+}
+
+input[type="range"].studio-fader::-moz-range-thumb {
+  width: 16px;
+  height: 22px;
+  border-radius: 4px;
+  background: #f4f4f5;
+  border: 2px solid var(--brand-primary);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
